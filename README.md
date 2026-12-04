@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Roua Hamrouni" width="100%">
+<img src="banner .svg" alt="Roua Hamrouni" width="100%">
 
 **Building reliable, well-evaluated AI systems ready for deployment** 🚀
 
